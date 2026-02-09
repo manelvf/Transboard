@@ -89,7 +89,7 @@ GEM
     mini_mime (1.1.5)
     minitest (6.0.1)
       prism (~> 1.5)
-    mongo (2.22.0)
+    mongo (2.23.0)
       base64
       bson (>= 4.14.1, < 6.0.0)
     mongo_mapper (0.17.0)
@@ -240,7 +240,7 @@ DEPENDENCIES
   gettext (~> 3.4)
   haml (~> 7.2)
   minitest (~> 6.0)
-  mongo (~> 2.22)
+  mongo (~> 2.23)
   mongo_mapper (~> 0.15)
   pony (~> 1.13)
   puma (~> 7.1)
