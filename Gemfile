@@ -27,7 +27,7 @@ gem 'mongo_mapper', '~> 0.15'       # MongoDB ORM/ODM
 gem 'bson', '~> 5.0'                 # BSON serialization format
 
 # Internationalization
-gem 'gettext', '~> 3.4'              # i18n and localization
+gem 'gettext', '~> 3.5'              # i18n and localization
 gem 'fast_gettext', '~> 4.1'        # Performance-optimized gettext
 
 # Email
